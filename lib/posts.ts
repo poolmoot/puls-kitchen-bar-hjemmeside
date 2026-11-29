@@ -1840,6 +1840,130 @@ Ja, der er god parkeringsmulighed i Ørestad direkte ved restauranten. Metro Ør
 
 Læs også: [Komponér din egenbrunch.](https://www.pulskitchen.dk/brunch)`
   }
+  , {
+    slug: "frokost-naer-royal-arena-puls-kitchen",
+    title: "Frokost nær Royal Arena | PULS Kitchen",
+    seoTitle: "Frokost nær Royal Arena | PULS Kitchen",
+    seoDescription:
+      "Spis frokost 500 m fra Royal Arena: smørrebrød til kl. 15, burgere og klassikere hos PULS Kitchen i Ørestad.",
+    excerpt:
+      "Planlæg frokost tæt på Royal Arena med smørrebrød, burgere, klassikere og en drink fra baren. PULS Kitchen ligger 500 m fra hallen.",
+    date: "2026-11-29",
+    tags: ["frokost nær Royal Arena", "frokost i Ørestad", "smørrebrød", "PULS Kitchen", "frokost før koncert"],
+    authorName: "Puls Kitchen",
+    authorTitle: "head of conent",
+    coverImage:
+      "/images/blog/frokost-naer-royal-arena-puls-kitchen.webp",
+    coverImageAlt: "Frokost nær Royal Arena | PULS Kitchen",
+    body: `PULS Kitchen & Bar ligger på Arne Jacobsens Allé 9 i Ørestad, 500 m fra Royal Arena. Frokostkortet har smørrebrød, klassikere, salater, burgere og retter fra havet, og det serveres hver dag.
+
+### Hvad rummer frokosten hos PULS?
+
+- Afstand: 500 m til Royal Arena (5-7 minutters gang) og 600 m til Bella Centret.
+- Tider: mandag-fredag kl. 11-16 og lørdag-søndag kl. 10-16.
+- Smørrebrød serveres frem til kl. 15: 85 kr. for ét stykke og 160 kr. for to.
+- Pladser: 140 indendørs og 150 på den store træterrasse ved vandet.
+
+## Hvor ligger PULS Kitchen i forhold til Royal Arena?
+
+PULS Kitchen ligger 500 m fra Royal Arena, og der er cirka 5-7 minutters gang. Til Bella Centret er der cirka 10-12 minutters gang. Fields og Cabinn Metro Hotel ligger også i gåafstand, og Ørestad Metro Station er 5 minutters gang fra restauranten.
+
+Kommer du i bil, er der en stor parkeringsplads på den anden side af gaden.
+
+### 1. Find adressen
+
+Sæt kurs mod Arne Jacobsens Allé 9, 2300 København S. Derfra er der 500 m til Royal Arena.
+
+### 2. Vælg din plads
+
+PULS har plads til 140 gæster indendørs og 150 på terrassen ved vandet, så du kan sidde inde eller ude.
+
+## Hvornår serverer PULS Kitchen frokost?
+
+Frokost serveres mandag-fredag kl. 11-16 og lørdag-søndag kl. 10-16. Smørrebrødet serveres frem til kl. 15, så bestil det, før klokken bliver 15.
+
+### 1. Vælg tidspunkt
+
+På hverdage kan du spise frokost fra kl. 11, og i weekenden begynder frokosten allerede kl. 10.
+
+### 2. Tænk på smørrebrødet
+
+Har du lyst til smørrebrød, så planlæg efter kl. 15. Resten af frokostkortet serveres til kl. 16.
+
+## Hvilket smørrebrød kan du få til frokost?
+
+Frokostkortet har syv slags smørrebrød: Rødspætte, Avocado, Lakse Rilette, Hønsesalat, Roast Beef, Kartoffelmad og Æg & Rejer.
+
+- Rødspætte med grov remoulade, fennikel, friterede kapers, radiser og grillet citron.
+- Avocado med hytteost, radiser, soltørret tomat og sesamfrø.
+- Lakse Rilette med varmrøget laks, creme fraiche, citron og dild.
+- Hønsesalat med svampe, asparges, friterede kapers og bacon.
+- Roast Beef med peberrod, syltede agurk, remoulade og friterede løg.
+- Kartoffelmad med nye kartofler, bacon, mayo og syltede løg.
+- Æg & Rejer med håndpillede rejer, hjertesalat, caviart og mayo.
+
+Er I flere ved bordet, kan I vælge hver jeres smørrebrød.
+
+## Hvad koster smørrebrød hos PULS Kitchen?
+
+Ét stykke smørrebrød koster 85 kr., og to stykker koster 160 kr. Til Rødspætte og Avocado kan du tilvælge håndpillede fjordrejer for 25 kr.
+
+## Hvilke burgere og klassikere finder du på frokostkortet?
+
+Du kan vælge mellem fire burgere: Puls Burger, Spicy Burger, Veggie Burger og en burger med crispy kylling. Blandt klassikerne er der Ribeye, Ravioli, Club Sandwich, Pasta Trøffel og Snack Nachos.
+
+### 1. Vælg en burger
+
+Puls Burger og Spicy Burger er lavet på flammegrillet oksekød i brioche bolle, og Veggie Burger er lavet på kikærtebøf. Burgerne koster 155 kr. og serveres med ovnbagte timiankartofler. Vil du hellere have grove fritter, koster det 10 kr. ekstra.
+
+### 2. Vælg en klassiker
+
+Ribeye er kornfodret kødkvæg fra Uruguay med sprøde fritter og bearnaise og koster 325 kr. Ravioli med ricotta, spinat, salvie og frisk parmesan koster 155 kr., og det samme gør Club Sandwich og Pasta Trøffel. Snack Nachos koster 115 kr.
+
+## Hvilke salater og retter fra havet kan du vælge?
+
+Frokostkortet har to salater, Chèvre Chaud og Cæsar, begge til 155 kr. Fra havet kan du få Moules Frites med hvidvinsdampede blåmuslinger og Fish N' Chips med torsk, begge til 165 kr.
+
+## Kan du få en drink sammen med frokosten?
+
+Ja, PULS har en bar med håndlavede cocktails, vine og kolde øl, som du kan nyde ved baren eller ved bordet. Drinkskortet har blandt andet Aperol Spritz, Limoncello Spritz, French 75, Gin & Tonic og Mojito. Af øl er der Royal, Birra Moretti, Anarkist og Schiøtz.
+
+## Hvordan passer PULS Kitchen til en frokost før en koncert?
+
+PULS Kitchen ligger 5-7 minutters gang fra Royal Arena, så du kan spise i ro og gå roligt videre mod hallen. PULS anbefaler at ankomme senest 1,5-2 timer før koncertstart og at booke bord på forhånd på koncertaftener. Der er altid vegetariske alternativer, og har du allergier, så sig det ved booking.
+
+På udvalgte koncert- og konferencedage serverer PULS en særlig koncertmenu. Du kan se den på siden om [koncertmenuen](https://www.pulskitchen.dk/koncertmenu).
+
+Foretrækker du brunch, serverer PULS en [Byg-Selv-Brunch](https://www.pulskitchen.dk/brunch) mandag-fredag kl. 11-14 med tre retter for 95 kr. eller fem retter for 145 kr.
+
+### Hvor langt er der fra PULS Kitchen til Royal Arena?
+
+Der er 500 m fra PULS Kitchen til Royal Arena, cirka 5-7 minutters gang. Restauranten ligger på Arne Jacobsens Allé 9, 2300 København S.
+
+### Hvornår kan jeg spise frokost hos PULS Kitchen?
+
+Frokost serveres mandag-fredag kl. 11-16 og lørdag-søndag kl. 10-16. Smørrebrød serveres frem til kl. 15.
+
+### Hvad koster smørrebrød?
+
+Ét stykke smørrebrød koster 85 kr., og to stykker koster 160 kr.
+
+### Hvilke burgere kan jeg bestille til frokost?
+
+Frokostkortet har Puls Burger, Spicy Burger, Veggie Burger og en burger med crispy kylling. Alle koster 155 kr.
+
+### Kan jeg bestille en drink til frokost?
+
+Ja, baren har blandt andet Aperol Spritz, Limoncello Spritz, French 75, Gin & Tonic og Mojito samt øl fra Royal, Birra Moretti, Anarkist og Schiøtz.
+
+### Hvor ligger PULS Kitchen i forhold til Bella Centret og Fields?
+
+Der er 600 m til Bella Centret, cirka 10-12 minutters gang, og Fields og Cabinn Metro Hotel ligger i gåafstand fra restauranten.
+
+Puls Kitchen, head of conent.
+
+Som gæsten Sarah M. skriver: "Hver ret var frisk, smagfuld og smukt anrettet. En af de bedste spiseoplevelser, jeg har haft i København."`
+  }
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
