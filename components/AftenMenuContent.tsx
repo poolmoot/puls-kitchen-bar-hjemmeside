@@ -30,7 +30,7 @@ const categories: Category[] = [
       { da: "Charcuterie", price: "135,-", desc: "Lufttørret skinke, chorizo, ost, kompot, brød", descEn: "Air-dried ham, chorizo, cheese, compote, bread" },
       { da: "Burrata", price: "125,-", desc: "Cherrytomater, rucola, pesto, balsamico, basilikum", descEn: "Cherry tomatoes, rocket, pesto, balsamic, basil" },
       { da: "Rejecocktail", en: "Shrimp Cocktail", price: "125,-", desc: "Sprød salat, håndpillede rejer, avocado, caviart, thousand island dressing, citron, dild", descEn: "Crisp salad, hand-peeled shrimp, avocado, caviar, thousand island dressing, lemon, dill" },
-      { da: "Snack Nachos", price: "115,-", desc: "Cheddarost, jalapeños, chimichurri, guacamole, creme fraiche", descEn: "Cheddar, jalapeños, chimichurri, guacamole, sour cream", addon: "+ Crispy kylling 30,-", addonEn: "+ Crispy chicken 30,-" },
+      { da: "Snack Nachos", price: "135,-", desc: "Cheddarost, jalapeños, chimichurri, guacamole, creme fraiche", descEn: "Cheddar, jalapeños, chimichurri, guacamole, sour cream", addon: "+ Crispy kylling 30,-", addonEn: "+ Crispy chicken 30,-" },
       { da: "Bruschetta Al Pomodoro", price: "85,-", desc: "Rustikt brød, tomat, hvidløg, basilikum, olivenolie", descEn: "Rustic bread, tomato, garlic, basil, olive oil", addon: "+ Håndpillede rejer 25,-", addonEn: "+ Hand-peeled shrimp 25,-" },
       { da: "Gratineret Gedeost", en: "Gratinated Goat Cheese", price: "75,-", desc: "Valnød, honning, ristet brød chips", descEn: "Walnut, honey, toasted bread chips" },
     ],
@@ -47,17 +47,17 @@ const categories: Category[] = [
   {
     da: "Pasta",
     items: [
-      { da: "Pasta Trøffel", en: "Pasta Truffle", price: "165,-", desc: "Linguine, svampe, cremet sauce med trøffel", descEn: "Linguine, mushrooms, creamy truffle sauce", addon: "+ Grillet kyllingebryst 30,-", addonEn: "+ Grilled chicken breast 30,-" },
-      { da: "Ravioli", price: "165,-", desc: "Ravioli, ricotta, spinat, salvie, frisk parmesan", descEn: "Ravioli, ricotta, spinach, sage, fresh parmesan" },
+      { da: "Pasta Trøffel", en: "Pasta Truffle", price: "195,-", desc: "Rigatoni, svampe, cremet sauce med trøffel, grillet kyllingebryst", descEn: "Rigatoni, mushrooms, creamy truffle sauce, grilled chicken breast" },
+      { da: "Pasta Burrata", price: "165,-", desc: "Rigatoni, tomatsauce, hvidløg, mild chili, burrata, frisk basilikum", descEn: "Rigatoni, tomato sauce, garlic, mild chilli, burrata, fresh basil" },
     ],
   },
   {
     da: "Pizza",
     items: [
       { da: "Prosciutto", price: "155,-", desc: "Tomat, frisk mozzarella, lufttørret skinke, rucola, pesto", descEn: "Tomato, fresh mozzarella, air-dried ham, rocket, pesto" },
-      { da: "Piccante", price: "145,-", desc: "Tomat, frisk mozzarella, ventricina (stærk krydret pølse)", descEn: "Tomato, fresh mozzarella, ventricina (spicy cured sausage)" },
-      { da: "Vitello", price: "145,-", desc: "Tomat, frisk mozzarella, kalvekød, blue cheese, tuncreme, kapers", descEn: "Tomato, fresh mozzarella, veal, blue cheese, tuna cream, capers" },
-      { da: "Pepperoni", price: "135,-", desc: "Tomat, frisk mozzarella, pepperoni", descEn: "Tomato, fresh mozzarella, pepperoni" },
+      { da: "Piccante", price: "155,-", desc: "Tomat, frisk mozzarella, ventricina (stærk krydret pølse)", descEn: "Tomato, fresh mozzarella, ventricina (spicy cured sausage)" },
+      { da: "Vitello", price: "155,-", desc: "Tomat, frisk mozzarella, kalvekød, blue cheese, tuncreme, kapers", descEn: "Tomato, fresh mozzarella, veal, blue cheese, tuna cream, capers" },
+      { da: "Pepperoni", price: "145,-", desc: "Tomat, frisk mozzarella, pepperoni", descEn: "Tomato, fresh mozzarella, pepperoni" },
       { da: "Bianca", price: "135,-", desc: "Frisk mozzarella, kartoffel, rosmarin, hvidløg, trøffelolie", descEn: "Fresh mozzarella, potato, rosemary, garlic, truffle oil" },
       { da: "Rucola", price: "135,-", desc: "Tomat, frisk mozzarella, rucola, cherrytomat, parmesan", descEn: "Tomato, fresh mozzarella, rocket, cherry tomato, parmesan" },
       { da: "Margherita", price: "125,-", desc: "Tomat, frisk mozzarella, basilikum", descEn: "Tomato, fresh mozzarella, basil" },
@@ -66,18 +66,17 @@ const categories: Category[] = [
   {
     da: "Salater", en: "Salads",
     items: [
-      { da: "Chèvre Chaud", price: "165,-", desc: "Gedeost, grillet brød, syltede græskar, salat, balsamico glace, honning ristede valnødder, blåbær", descEn: "Goat's cheese, grilled bread, pickled squash, salad, balsamic glaze, honey roasted walnuts, blueberries" },
-      { da: "Cæsar", en: "Caesar", price: "165,-", desc: "Klassisk cæsar, crispy kylling, papadums", descEn: "Classic Caesar, crispy chicken, papadums" },
+      { da: "Chèvre Chaud", price: "175,-", desc: "Gedeost, grillet brød, syltede græskar, salat, balsamico glace, honning ristede valnødder, blåbær", descEn: "Goat's cheese, grilled bread, pickled squash, salad, balsamic glaze, honey roasted walnuts, blueberries" },
+      { da: "Cæsar", en: "Caesar", price: "175,-", desc: "Klassisk cæsar, crispy kylling, papadums", descEn: "Classic Caesar, crispy chicken, papadums" },
     ],
   },
   {
     da: "Burger",
-    note: "Serveres med ovnbagte timiankartofler — grove fritter +10,-", noteEn: "Served with oven-baked thyme potatoes — chunky fries +10,-",
     items: [
-      { da: "Puls Burger", price: "155,-", desc: "Flammegrillet oksekød, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, dijonnaise", descEn: "Flame-grilled beef, brioche bun, mixed leaves, cheddar, onion, tomato, cucumber, Dijon mayo", addon: "+ Bacon 15,-", addonEn: "+ Bacon 15,-" },
-      { da: "Spicy Burger", price: "155,-", desc: "Flammegrillet oksekød, brioche bolle, spæd salat, cheddar, syltede jalapeños, spicy salsa, chilimayo", descEn: "Flame-grilled beef, brioche bun, mixed leaves, cheddar, pickled jalapeños, spicy salsa, chilli mayo", addon: "+ Bacon 15,-", addonEn: "+ Bacon 15,-" },
-      { da: "Crispy Chicken", price: "155,-", desc: "Crispy kylling, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, dijonnaise", descEn: "Crispy chicken, brioche bun, mixed leaves, cheddar, onion, tomato, cucumber, Dijon mayo", addon: "+ Bacon 15,-", addonEn: "+ Bacon 15,-" },
-      { da: "Veggie Burger", price: "155,-", desc: "Kikærtebøf, brioche bolle, spæd salat, tomat, agurk, dijonnaise", descEn: "Chickpea patty, brioche bun, mixed leaves, tomato, cucumber, Dijon mayo" },
+      { da: "Puls Burger", price: "180,-", desc: "Flammegrillet oksekød, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, dijonnaise, bacon, fritter", descEn: "Flame-grilled beef, brioche bun, mixed leaves, cheddar, onion, tomato, cucumber, Dijon mayo, bacon, fries" },
+      { da: "Spicy Burger", price: "180,-", desc: "Flammegrillet oksekød, brioche bolle, spæd salat, cheddar, syltede jalapeños, spicy salsa, chilimayo, bacon, fritter", descEn: "Flame-grilled beef, brioche bun, mixed leaves, cheddar, pickled jalapeños, spicy salsa, chilli mayo, bacon, fries" },
+      { da: "Crispy Chicken", price: "180,-", desc: "Crispy kylling, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, dijonnaise, bacon, fritter", descEn: "Crispy chicken, brioche bun, mixed leaves, cheddar, onion, tomato, cucumber, Dijon mayo, bacon, fries" },
+      { da: "Veggie Burger", price: "165,-", desc: "Kikærtebøf, brioche bolle, spæd salat, tomat, agurk, dijonnaise, fritter", descEn: "Chickpea patty, brioche bun, mixed leaves, tomato, cucumber, Dijon mayo, fries" },
     ],
   },
   {
@@ -85,8 +84,7 @@ const categories: Category[] = [
     items: [
       { da: "Sprøde Fritter", en: "Fries", price: "55,-", desc: "Med dip", descEn: "With dip" },
       { da: "Chicken Hotwings", price: "55,-", desc: "Med dip", descEn: "With dip" },
-      { da: "Ovnbagte Timiankartofler", en: "Oven Baked Thyme Potatoes", price: "45,-", desc: "Med dip", descEn: "With dip" },
-      { da: "Sides & Snacks", price: "35,-", desc: "Grøn salat, peber, saltede mandler, middelhavsolver", descEn: "Green salad, pepper, salted almonds, Mediterranean olives" },
+      { da: "Sides & Snacks", price: "35,-", desc: "Grøn salat, peber, saltede mandler, middelhavsoliven", descEn: "Green salad, pepper, salted almonds, Mediterranean olives" },
       { da: "Dip & Sauce", price: "10,-", desc: "Ketchup, mayo, chili mayo, estragon mayo, dijonnaise, aioli, trøffelmayo, bearnaise, svampesauce", descEn: "Ketchup, mayo, chilli mayo, tarragon mayo, Dijon mayo, aioli, truffle mayo, béarnaise, mushroom sauce" },
     ],
   },
@@ -107,7 +105,7 @@ const categories: Category[] = [
       { da: "Gin & Tonic", price: "115,-" },
       { da: "Limoncello", price: "95,-" },
       { da: "Dark N' Stormy", price: "115,-" },
-      { da: "Doriac Rosé", price: "95,-" },
+      { da: "Sydfransk Rosé", en: "South of France Rosé", price: "95,-" },
       { da: "French 75", price: "115,-" },
       { da: "Prosecco", price: "75,-" },
     ],
@@ -137,7 +135,7 @@ export default function AftenMenuContent() {
                 <Dish
                   key={item.da}
                   name={en && item.en ? item.en : item.da}
-                  nameSub={!en ? item.en : undefined}
+                  nameSub={!en && !cat.drinkGrid ? item.en : undefined}
                   desc={en && item.descEn ? item.descEn : item.desc}
                   prices={item.price ? [{ value: kr(item.price) }] : undefined}
                   addon={addon ? kr(addon) : undefined}

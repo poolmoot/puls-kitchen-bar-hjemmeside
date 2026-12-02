@@ -10,17 +10,17 @@ const drinks = [
   { name: "Gin & Tonic",          price: "115,-" },
   { name: "Aperol Spritz",        price: "95,-"  },
   { name: "Dark N' Stormy",       price: "115,-" },
-  { name: "Doriac Rosé",          price: "95,-"  },
+  { name: "Sydfransk Rosé",       nameEn: "South of France Rosé", price: "95,-" },
   { name: "French 75",            price: "115,-" },
   { name: "Prosecco",             price: "75,-"  },
 ];
 
 const mainDishes = [
   { da: "Ribeye Steak",       price: "345,-", desc: "Kornfodret kødkvæg fra Uruguay, sprøde fritter & bearnaise", descEn: "Corn-fed beef from Uruguay, crispy fries & béarnaise" },
-  { da: "Pasta Trøffel",      price: "195,-", desc: "Linguine, grillet kylling, svampe, trøffel, cremet sauce", descEn: "Linguine, grilled chicken, mushrooms, truffle, creamy sauce" },
+  { da: "Pasta Trøffel",      price: "195,-", desc: "Rigatoni, svampe, cremet sauce med trøffel, grillet kyllingebryst", descEn: "Rigatoni, mushrooms, creamy truffle sauce, grilled chicken breast" },
   { da: "Puls Burger",        price: "180,-", desc: "Flammegrillet oksekød, bacon, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, fritter, dijonnaise", descEn: "Flame-grilled beef, bacon, brioche bun, mixed leaves, cheddar, onion, tomato, cucumber, fries, Dijon mayo" },
   { da: "Fish N' Chips",      price: "175,-", desc: "Torsk, grove fritter, sauce tartar", descEn: "Cod, chunky fries, tartare sauce" },
-  { da: "Chèvre Chaud Salat", price: "165,-", desc: "Gedeost, grillet brød, syltede græskar, spæd salat, balsamico glace, honning ristede valnødder, friske bær", descEn: "Goat's cheese, grilled bread, pickled squash, mixed leaves, balsamic glaze, honey roasted walnuts, fresh berries" },
+  { da: "Chèvre Chaud Salat", price: "175,-", desc: "Gedeost, grillet brød, syltede græskar, spæd salat, balsamico glace, honning ristede valnødder, friske bær", descEn: "Goat's cheese, grilled bread, pickled squash, mixed leaves, balsamic glaze, honey roasted walnuts, fresh berries" },
 ];
 
 const desserts = [
@@ -41,7 +41,7 @@ export default function KoncertMenuContent() {
         note={en ? "Price per glass" : "Pris pr. glas"}
       >
         {drinks.map((d) => (
-          <Dish key={d.name} name={d.name} prices={[{ value: kr(d.price) }]} />
+          <Dish key={d.name} name={en && d.nameEn ? d.nameEn : d.name} prices={[{ value: kr(d.price) }]} />
         ))}
       </MenuBand>
 
@@ -68,10 +68,6 @@ export default function KoncertMenuContent() {
         {desserts.map((item) => (
           <Dish key={item.da} name={item.da} desc={en ? item.descEn : item.desc} prices={[{ value: kr(item.price) }]} />
         ))}
-      </MenuBand>
-
-      <MenuBand index={4} title={en ? "Extra" : "Ekstra"} sub={en ? undefined : "Extra"}>
-        <Dish name={en ? "Fries with Dip" : "Sprøde Fritter m. Dip"} nameSub={en ? undefined : "Fries with Dip"} prices={[{ value: "55 kr." }]} />
       </MenuBand>
 
       <p className="mt-6 text-center text-xs text-obsidian/55">{t.koncertAllergens}</p>

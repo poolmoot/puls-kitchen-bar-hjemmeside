@@ -180,7 +180,7 @@ export default function BrunchPage() {
                   <h3 className="font-sans font-semibold text-xs tracking-[0.22em] uppercase text-forest">Smørrebrød <span className="text-stone font-normal normal-case tracking-normal">· Open Sandwiches</span></h3>
                 </div>
                 <p className="text-xs text-stone mb-1">Frem til kl. 15.00 · Until 3 PM</p>
-                <p className="text-xs text-forest/60 mb-6">1 stk. — 85,- &nbsp; 2 stk. — 160,-</p>
+                <p className="text-xs text-forest/60 mb-6">1 stk. — 95,- &nbsp; 2 stk. — 180,-</p>
                 <div className="divide-y divide-border-col">
                   {[
                     { da: "Rødspætte", en: "Plaice Fillet", desc: "Grov remoulade · Fennikel · Friterede kapers · Caviart · Radiser · Grønt · Grillet citron", descEn: "Coarse remoulade · Fennel · Fried capers · Caviart · Radishes · Greens · Grilled lemon", addon: "+ Håndpillede fjordrejer 25,-" },
@@ -211,10 +211,10 @@ export default function BrunchPage() {
                 <div className="divide-y divide-border-col">
                   {[
                     { da: "Ribeye", price: "325,-", desc: "Kornfodret kødkvæg fra Uruguay · Sprøde fritter · Bearnaise sauce", descEn: "Grain-fed beef from Uruguay · Crispy fries · Bearnaise sauce" },
-                    { da: "Ravioli", price: "155,-", desc: "Ravioli · Ricotta · Spinat · Salvie · Frisk parmesan", descEn: "Ravioli · Ricotta · Spinach · Sage · Fresh parmesan" },
+                    { da: "Pasta Trøffel", en: "Pasta Truffle", price: "185,-", desc: "Rigatoni · Svampe · Cremet sauce med trøffel · Grillet kyllingebryst", descEn: "Rigatoni · Mushrooms · Creamy truffle sauce · Grilled chicken breast" },
+                    { da: "Pasta Burrata", price: "155,-", desc: "Rigatoni · Tomatsauce · Hvidløg · Mild chili · Burrata · Frisk basilikum", descEn: "Rigatoni · Tomato sauce · Garlic · Mild chilli · Burrata · Fresh basil" },
                     { da: "Club Sandwich", price: "155,-", desc: "Grillet kyllingebryst · Spæd salat · Tomat · Rødløg · Bacon · Karry · Ovnbagte timiankartofler · Dijonnaise", descEn: "Grilled chicken breast · Baby salad · Tomato · Red onion · Bacon · Curry · Oven baked thyme potatoes · Dijonnaise" },
-                    { da: "Pasta Trøffel", en: "Pasta Truffle", price: "155,-", desc: "Linguine · Svampe · Trøffel · Cremet sauce", descEn: "Linguine · Mushrooms · Truffle · Creamy sauce", addon: "+ Grillet kyllingebryst 30,-" },
-                    { da: "Snack Nachos", price: "115,-", desc: "Cheddarost · Jalapeños · Chimichurri · Guacamole · Creme fraiche", descEn: "Cheddar cheese · Jalapeños · Chimichurri · Guacamole · Sour cream", addon: "+ Crispy kylling 30,-" },
+                    { da: "Snack Nachos", price: "135,-", desc: "Cheddarost · Jalapeños · Chimichurri · Guacamole · Creme fraiche", descEn: "Cheddar cheese · Jalapeños · Chimichurri · Guacamole · Sour cream", addon: "+ Crispy kylling 30,-" },
                   ].map((item) => (
                     <div key={item.da} className="py-5 flex gap-4 justify-between">
                       <div className="flex-1">
@@ -236,8 +236,8 @@ export default function BrunchPage() {
                 <h3 className="font-sans font-semibold text-xs tracking-[0.22em] uppercase text-forest mb-6">Salater <span className="text-stone font-normal normal-case tracking-normal">· Salads</span></h3>
                 <div className="divide-y divide-border-col">
                   {[
-                    { da: "Chèvre Chaud", price: "155,-", desc: "Gedeost · Grillet brød · Syltede græskar · Salat · Balsamico glace · Honning ristede valnødder · Blåbær", descEn: "Goat cheese · Grilled bread · Pickled pumpkin · Salad · Balsamic glace · Honey roasted walnuts · Blueberries" },
-                    { da: "Cæsar", en: "Caesar", price: "155,-", desc: "Klassisk cæsar · Crispy kylling · Papadums", descEn: "Classic Caesar · Crispy chicken · Papadums" },
+                    { da: "Chèvre Chaud", price: "165,-", desc: "Gedeost · Grillet brød · Syltede græskar · Salat · Balsamico glace · Honning ristede valnødder · Blåbær", descEn: "Goat cheese · Grilled bread · Pickled pumpkin · Salad · Balsamic glace · Honey roasted walnuts · Blueberries" },
+                    { da: "Cæsar", en: "Caesar", price: "165,-", desc: "Klassisk cæsar · Crispy kylling · Papadums", descEn: "Classic Caesar · Crispy chicken · Papadums" },
                   ].map((item) => (
                     <div key={item.da} className="py-5 flex gap-4 justify-between">
                       <div className="flex-1">
@@ -255,22 +255,19 @@ export default function BrunchPage() {
             {/* Burger */}
             <FadeIn>
               <div className="mb-12">
-                <h3 className="font-sans font-semibold text-xs tracking-[0.22em] uppercase text-forest mb-2">Burger</h3>
-                <p className="text-xs text-stone mb-1">Alle burgere serveres med ovnbagte timiankartofler. Ønskes grove fritter i stedet +10,-</p>
-                <p className="text-xs text-stone mb-6">All burgers are served with oven baked thyme potatoes. Want coarse fries instead +10,-</p>
+                <h3 className="font-sans font-semibold text-xs tracking-[0.22em] uppercase text-forest mb-6">Burger</h3>
                 <div className="divide-y divide-border-col">
                   {[
-                    { da: "Puls Burger", price: "155,-", desc: "Flammegrillet oksekød · Brioche bolle · Spæd salat · Cheddar · Løg · Tomat · Agurk · Dijonnaise", descEn: "Flame grilled beef · Brioche bun · Baby salad · Cheddar · Onions · Tomato · Cucumber · Dijonnaise", addon: "+ Bacon 15,-" },
-                    { da: "Spicy Burger", price: "155,-", desc: "Flammegrillet oksekød · Brioche bolle · Spæd salat · Cheddar · Syltede jalapeños · Spicy salsa · Chilimayo", descEn: "Flame grilled beef · Brioche bun · Baby salad · Cheddar · Pickled jalapeños · Spicy salsa · Chili mayo", addon: "+ Bacon 15,-" },
-                    { da: "Crispy Chicken", price: "155,-", desc: "Crispy kylling · Brioche bolle · Spæd salat · Cheddar · Løg · Tomat · Agurk · Dijonnaise", descEn: "Crispy chicken · Brioche bun · Baby salad · Cheddar · Onions · Tomato · Cucumber · Dijonnaise", addon: "+ Bacon 15,-" },
-                    { da: "Veggie Burger", price: "155,-", desc: "Kikærtebøf · Brioche bolle · Spæd salat · Tomat · Agurk · Dijonnaise", descEn: "Chickpea steak · Brioche bun · Baby salad · Tomato · Cucumber · Dijonnaise" },
+                    { da: "Puls Burger", price: "175,-", desc: "Flammegrillet oksekød · Brioche bolle · Spæd salat · Cheddar · Løg · Tomat · Agurk · Dijonnaise · Bacon · Fritter", descEn: "Flame grilled beef · Brioche bun · Baby salad · Cheddar · Onions · Tomato · Cucumber · Dijonnaise · Bacon · Fries" },
+                    { da: "Spicy Burger", price: "175,-", desc: "Flammegrillet oksekød · Brioche bolle · Spæd salat · Cheddar · Syltede jalapeños · Spicy salsa · Chilimayo · Bacon · Fritter", descEn: "Flame grilled beef · Brioche bun · Baby salad · Cheddar · Pickled jalapeños · Spicy salsa · Chili mayo · Bacon · Fries" },
+                    { da: "Crispy Chicken", price: "175,-", desc: "Crispy kylling · Brioche bolle · Spæd salat · Cheddar · Løg · Tomat · Agurk · Dijonnaise · Bacon · Fritter", descEn: "Crispy chicken · Brioche bun · Baby salad · Cheddar · Onions · Tomato · Cucumber · Dijonnaise · Bacon · Fries" },
+                    { da: "Veggie Burger", price: "165,-", desc: "Kikærtebøf · Brioche bolle · Spæd salat · Tomat · Agurk · Dijonnaise · Fritter", descEn: "Chickpea steak · Brioche bun · Baby salad · Tomato · Cucumber · Dijonnaise · Fries" },
                   ].map((item) => (
                     <div key={item.da} className="py-5 flex gap-4 justify-between">
                       <div className="flex-1">
                         <p className="font-semibold text-forest text-sm">{item.da}</p>
                         <p className="text-xs text-forest/55 mt-1">{item.desc}</p>
                         <p className="text-xs text-stone mt-0.5">{item.descEn}</p>
-                        {item.addon && <p className="text-xs text-gold mt-1">{item.addon}</p>}
                       </div>
                       <p className="font-semibold text-forest text-sm shrink-0">{item.price}</p>
                     </div>
@@ -309,8 +306,7 @@ export default function BrunchPage() {
                   {[
                     { da: "Sprød Fritter", en: "Fries", price: "55,-", desc: "Med dip · With dip" },
                     { da: "Chicken Hotwings", price: "55,-", desc: "Med dip · With dip" },
-                    { da: "Ovnbagte Timiankartofler", en: "Oven Baked Thyme Potatoes", price: "45,-", desc: "Med dip · With dip" },
-                    { da: "Sides & Snacks", price: "35,-", desc: "Grøn salat · Peber · Saltede mandler · Middelhavsolver", descEn: "Green Salad · Almonds salted · Olive Mediterranean mix" },
+                    { da: "Sides & Snacks", price: "35,-", desc: "Grøn salat · Peber · Saltede mandler · Middelhavsoliven", descEn: "Green Salad · Almonds salted · Olive Mediterranean mix" },
                     { da: "Dip & Sauce", price: "10,-", desc: "Ketchup · Mayo · Chili mayo · Estragon mayo · Dijonnaise · Aioli · Trøffelmayo · Bearnaise · Svampesauce", descEn: "Ketchup · Mayo · Chilli Mayo · Tarragon mayo · Dijonnaise · Aioli · Truffle mayo · Bearnaise · Mushrooms sauce" },
                   ].map((item) => (
                     <div key={item.da} className="py-5 flex gap-4 justify-between">

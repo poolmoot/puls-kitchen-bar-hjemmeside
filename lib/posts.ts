@@ -71,11 +71,11 @@ På hverdage kl. 11-14 serverer PULS en byg-selv-brunch. Lørdag og søndag kl. 
 
 ### 2. Nyd en frokost.
 
-Frokostkortet gælder mandag til fredag fra kl. 11.00 og lørdag og søndag fra kl. 10.00, alle dage til kl. 16.00. Det rummer blandt andet Puls Burger (145 kr.), Fish N' Chips (155 kr.), Chèvre Chaud-salat (145 kr.) og smørrebrød fra 85 kr. for ét stykke. Smørrebrødet serveres til kl. 15.00.
+Frokostkortet gælder mandag til fredag fra kl. 11.00 og lørdag og søndag fra kl. 10.00, alle dage til kl. 16.00. Det rummer blandt andet Puls Burger (175 kr.), Fish N' Chips (165 kr.), Chèvre Chaud-salat (165 kr.) og smørrebrød fra 95 kr. for ét stykke. Smørrebrødet serveres til kl. 15.00.
 
 ### 3. Vælg noget fra aftenkortet.
 
-Aftenkortet gælder fra kl. 16.00. Her finder du blandt andet Ribeye med pommes frites og bearnaise (325 kr.), Braiseret Okse (235 kr.), Pasta Trøffel med linguine, svampe og cremet trøffelsauce (165 kr.) og Ravioli med ricotta og spinat (165 kr.). Tilkøb af grillet kyllingebryst til pastaen koster 30 kr.
+Aftenkortet gælder fra kl. 16.00. Her finder du blandt andet Ribeye med pommes frites og bearnaise (345 kr.), Braiseret Okse (245 kr.), Pasta Trøffel med rigatoni, svampe, cremet trøffelsauce og grillet kyllingebryst (195 kr.) og Pasta Burrata med tomatsauce, mild chili og burrata (165 kr.).
 
 ### 4. Slut af med dessert.
 
@@ -175,7 +175,7 @@ Restauranten har happy hour om torsdagen, en koncert- og konferencemenu på udva
 - Gavekort, hvor du selv vælger beløbet.
 - Skræddersyede menuer til private arrangementer.
 
-Koncert- og konferencemenuen indeholder blandt andet Ribeye Steak (325 kr.) og Fish N' Chips (175 kr.). Under "Kokken Anbefaler" står en Ribeye Steak med Vanilje Panna Cotta til en samlet pris på 375 kr. Restauranten anbefaler at møde op 1,5-2 timer før koncerten og at booke på forhånd.
+Koncert- og konferencemenuen indeholder blandt andet Ribeye Steak (345 kr.) og Fish N' Chips (175 kr.). Under "Kokken Anbefaler" står en Ribeye Steak med Vanilje Panna Cotta til en samlet pris på 395 kr. Restauranten anbefaler at møde op 1,5-2 timer før koncerten og at booke på forhånd.
 
 Gavekortet købes på hjemmesiden og leveres digitalt på mail, enten direkte til modtageren eller til dig selv. Du vælger selv beløbet, og ifølge siden har kortet ingen udløbsdato og kan bruges til mad og drikke hos PULS.
 
@@ -765,7 +765,7 @@ Beskrivelserne ovenfor er de ingredienser, drinkskortet selv nævner.
 - Prisen er 345,- for en pitcher.
 - Pitchers er en måde at dele drinks på i en større gruppe, når I mødes før koncerten.
 
-På aftenkortet og koncertmenuen findes desuden afsnittet Start Aftenen med et Glas. Her står Gin & Tonic Hendricks 125,-, Limoncello 95,-, Gin & Tonic 115,-, Aperol Spritz 95,-, Dark N' Stormy 115,-, Doriac Rosé 95,-, French 75 115,- og Prosecco 75,-.
+På aftenkortet og koncertmenuen findes desuden afsnittet Start Aftenen med et Glas. Her står Gin & Tonic Hendricks 125,-, Limoncello 95,-, Gin & Tonic 115,-, Aperol Spritz 95,-, Dark N' Stormy 115,-, Sydfransk Rosé 95,-, French 75 115,- og Prosecco 75,-.
 
 ### Hvilke øl og alkoholfri drikke findes på drinkskortet?
 
@@ -776,7 +776,7 @@ På aftenkortet og koncertmenuen findes desuden afsnittet Start Aftenen med et G
 - Heineken 0,0 % på flaske: 45,-.
 - Sodavand, øko-saft, danskvand og isvand samt friskpresset juice og shakes til 55,-.
 
-Vinkortet har bobler, rosé, hvidvin, rødvin og dessertvin. Prosecco fra Corte Delle Calli beskrives som "Frisk og blød med fine frugtige noter" og står til 75,- pr. glas, og Doriac rosé er en "Klassisk, tør, lys, sydfransk rosé" til 95,- pr. glas. Flaskepriserne på kortet starter ved 295,-. Der er også varme drikke fra Lavazza, blandt andet Americano, Caffé Latte, Cappuccino og Irish Coffee.
+Vinkortet har bobler, rosé, hvidvin, rødvin og dessertvin. Prosecco Brut fra Sacchetto beskrives som "Tør og frisk med fine frugtige noter" og står til 75,- pr. glas, og rosévinen Cinsault fra Louis Eschenauer koster 85,- pr. glas. Flaskepriserne på kortet starter ved 325,-. Der er også varme drikke fra Lavazza, blandt andet Americano, Caffé Latte, Cappuccino og Irish Coffee.
 
 ## Hvornår er der happy hour hos PULS?
 
@@ -798,31 +798,31 @@ Ja. PULS serverer aftenkort fra kl. 16.00 alle dage, og køkkenet lukker kl. 21.
 ### Hvilke små retter og hovedretter står på aftenkortet?
 
 - Carpaccio, 135,-: tyndskåret kalveinderlår, olivenolie, rucola, pinjekerner og parmesan.
-- Charcuterie, 125,-: lufttørret skinke, chorizo, ost, kompot og brød.
+- Charcuterie, 135,-: lufttørret skinke, chorizo, ost, kompot og brød.
 - Burrata, 125,-: cherrytomater, rucola, pesto, balsamico og basilikum.
 - Rejecocktail, 125,-: spæd salat, håndpillede rejer, avocado, caviart, thousand island dressing, citron og dild.
-- Snack Nachos, 95,-: cheddarost, jalapeños, chimichurri, guacamole og creme fraiche.
+- Snack Nachos, 135,-: cheddarost, jalapeños, chimichurri, guacamole og creme fraiche.
 - Bruschetta Al Pomodoro, 85,-: rustikt brød, tomat, hvidløg, basilikum og olivenolie.
 - Gratineret Gedeost, 75,-: valnød, honning og ristet brød chips.
-- Ribeye, 325,-: kornfodret kødkvæg fra Uruguay, sprøde fritter og bearnaise sauce.
-- Braiseret Okse, 235,-: langtidsbraiseret oksetykkam, knuste kartofler med trøffel, sauterede svampe, perleløg, demi glace og hakkede mandler.
+- Ribeye, 345,-: kornfodret kødkvæg fra Uruguay, sprøde fritter og bearnaise sauce.
+- Braiseret Okse, 245,-: langtidsbraiseret oksetykkam, knuste kartofler med trøffel, sauterede svampe, perleløg, demi glace og hakkede mandler.
 - Fish N' Chips, 175,-: torsk, grove fritter og sauce tartar.
 - Moules Frites, 175,-: hvidvinsdampende blåmuslinger, cremet sauce, grove fritter og aioli.
 
-Aftenkortet har også pasta og pizza. Pasta Trøffel koster 165,- (linguine, svampe og cremet sauce med trøffel), og Ravioli koster 165,- (ravioli, ricotta, spinat, salvie og frisk parmesan). Pizzaerne er Prosciutto 145,-, Piccante 135,-, Vitello 135,-, Pepperoni 135,-, Bianca 135,-, Rucola 135,- og Margherita 125,-. Piccante er på menuen beskrevet med ventricina, en stærk krydret pølse.
+Aftenkortet har også pasta og pizza. Pasta Trøffel koster 195,- (rigatoni, svampe, cremet sauce med trøffel og grillet kyllingebryst), og Pasta Burrata koster 165,- (rigatoni, tomatsauce, hvidløg, mild chili, burrata og frisk basilikum). Pizzaerne er Prosciutto 155,-, Piccante 155,-, Vitello 155,-, Pepperoni 145,-, Bianca 135,-, Rucola 135,- og Margherita 125,-. Piccante er på menuen beskrevet med ventricina, en stærk krydret pølse.
 
 ### Hvilke salater og burgere er der på aftenkortet?
 
-- Chèvre Chaud, 155,-: gedeost, grillet brød, syltede græskar, salat, balsamico glace, honning ristede valnødder og blåbær.
-- Cæsar, 155,-: klassisk cæsar, grillet kyllingebryst og papadums.
-- Puls Burger, 155,-: flammegrillet oksekød, brioche bolle, spæd salat, cheddar, løg, tomat, agurk og dijonnaise.
-- Spicy Burger, 155,-: flammegrillet oksekød, brioche bolle, spæd salat, cheddar, syltede jalapeños, spicy salsa og chilimayo.
-- Kylling Burger, 155,-: grillet kyllingebryst, brioche bolle, spæd salat, cheddar, løg, agurk og dijonnaise.
-- Veggie Burger, 155,-: kikærtebøf, brioche bolle, spæd salat, tomat, agurk og dijonnaise.
+- Chèvre Chaud, 175,-: gedeost, grillet brød, syltede græskar, salat, balsamico glace, honning ristede valnødder og blåbær.
+- Cæsar, 175,-: klassisk cæsar, crispy kylling og papadums.
+- Puls Burger, 180,-: flammegrillet oksekød, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, dijonnaise, bacon og fritter.
+- Spicy Burger, 180,-: flammegrillet oksekød, brioche bolle, spæd salat, cheddar, syltede jalapeños, spicy salsa, chilimayo, bacon og fritter.
+- Crispy Chicken, 180,-: crispy kylling, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, dijonnaise, bacon og fritter.
+- Veggie Burger, 165,-: kikærtebøf, brioche bolle, spæd salat, tomat, agurk, dijonnaise og fritter.
 
-Burgerne serveres med ovnbagte timiankartofler, og grove fritter koster 10,- ekstra. Bacon kan tilføjes til tre af burgerne for 15,-. Til desserten har menuen Crème Brûlée med fløjlsblød vaniljecreme, sprød sukkerskorpe og friske bær til 85,-, Vanilje Panna Cotta med silkeblød panna cotta, karamelliseret pære og syltede bær til 85,- og Chokolade Fondant med lun chokoladefondant, vaniljeis, syltede bær og crumble til 95,-.
+Alle burgerne serveres med fritter, og i tre af dem er bacon med i prisen. Til desserten har menuen Crème Brûlée med fløjlsblød vaniljecreme, sprød sukkerskorpe og friske bær til 85,-, Vanilje Panna Cotta med silkeblød panna cotta, karamelliseret pære og syltede bær til 85,- og Chokolade Fondant med lun chokoladefondant, vaniljeis, syltede bær og crumble til 95,-.
 
-Om dagen har PULS frokostkort, som serveres mandag til fredag fra kl. 11.00 og lørdag og søndag fra kl. 10.00, alle dage til kl. 16.00. Her står blandt andet smørrebrød (1 stk. 85,- eller 2 stk. 160,-, frem til kl. 15.00) med rødspætte, avocado, lakse rilette, hønsesalat, roast beef, kartoffelmad og æg og rejer, samt klassikere som Ribeye 275,-, Club Sandwich 145,- og Fish N' Chips 155,-.
+Om dagen har PULS frokostkort, som serveres mandag til fredag fra kl. 11.00 og lørdag og søndag fra kl. 10.00, alle dage til kl. 16.00. Her står blandt andet smørrebrød (1 stk. 95,- eller 2 stk. 180,-, frem til kl. 15.00) med rødspætte, avocado, lakse rilette, hønsesalat, roast beef, kartoffelmad og æg og rejer, samt klassikere som Ribeye 325,-, Club Sandwich 155,- og Fish N' Chips 165,-.
 
 ## Hvad er PULS' koncert- og konferencemenu?
 
@@ -830,13 +830,13 @@ Koncert- og konferencemenuen er en særskilt menu, som restauranten kun serverer
 
 ### Hvilke retter og priser står på koncertmenuen?
 
-- Ribeye Steak, 325,-: Kornfodret kødkvæg fra Uruguay, sprøde fritter & bearnaise.
-- Pasta Trøffel, 195,-: linguine, grillet kylling, svampe, trøffel og cremet sauce.
+- Ribeye Steak, 345,-: Kornfodret kødkvæg fra Uruguay, sprøde fritter & bearnaise.
+- Pasta Trøffel, 195,-: rigatoni, svampe, cremet sauce med trøffel og grillet kyllingebryst.
 - Puls Burger, 180,-: flammegrillet oksekød, bacon, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, fritter og dijonnaise.
 - Fish N' Chips, 175,-: torsk, grove fritter og sauce tartar.
-- Chèvre Chaud Salat, 155,-: gedeost, grillet brød, syltede græskar, spæd salat, balsamico glace, honning ristede valnødder og friske bær.
-- Kokken Anbefaler: Ribeye Steak med sprøde fritter og bearnaise samt Vanilje Panna Cotta, samlet pris 375,-. Side salat kan tilføjes for 35,-.
-- Vanilje Panna Cotta, 85,-, og Sprøde Fritter m. Dip, 55,-.
+- Chèvre Chaud Salat, 175,-: gedeost, grillet brød, syltede græskar, spæd salat, balsamico glace, honning ristede valnødder og friske bær.
+- Kokken Anbefaler: Ribeye Steak med sprøde fritter og bearnaise samt Vanilje Panna Cotta, samlet pris 395,-. Side salat kan tilføjes for 35,-.
+- Dessert: Vanilje Panna Cotta, 85,-.
 
 Koncertmenuen åbner med det samme afsnit som aftenkortet, Start Aftenen med et Glas, så man kan begynde med en drink. På koncertsiden skriver PULS: "Vi tilbyder altid vegetariske alternativer." Samme sted står der: "Fortæl os gerne om eventuelle allergier ved booking."
 
@@ -977,7 +977,7 @@ Oplysningerne i artiklen er hentet fra PULS Kitchen & Bars egne sider i oktober 
 - Frokost serveres mandag til fredag kl. 11-16 og lørdag til søndag kl. 10-16.
 - Smørrebrød kan bestilles frem til kl. 15.
 - Frokostkortet har syv slags smørrebrød samt klassikere, salater, burgere og retter fra havet.
-- Ét stykke smørrebrød koster 85 kr., og to stykker koster 160 kr.
+- Ét stykke smørrebrød koster 95 kr., og to stykker koster 180 kr.
 
 ## Hvornår kan man spise frokost på PULS i Ørestad?
 
@@ -997,7 +997,7 @@ PULS ligger på Arne Jacobsens Allé 9, 2300 København S. Restauranten ligger 5
 
 ## Hvilket smørrebrød kan man vælge, og hvad koster det?
 
-Smørrebrødskortet byder på Rødspætte, Avocado, Lakse Rilette, Hønsesalat, Roast Beef, Kartoffelmad samt Æg & Rejer. Ét stykke koster 85 kr., og to stykker koster 160 kr., og smørrebrød serveres frem til kl. 15.
+Smørrebrødskortet byder på Rødspætte, Avocado, Lakse Rilette, Hønsesalat, Roast Beef, Kartoffelmad samt Æg & Rejer. Ét stykke koster 95 kr., og to stykker koster 180 kr., og smørrebrød serveres frem til kl. 15.
 
 ### 1. Vælg mellem syv slags
 
@@ -1005,19 +1005,19 @@ Start med at se på navnene på kortet, og vælg den variant, du har lyst til. R
 
 ### 2. Bestem, om du vil have ét eller to stykker
 
-Et stykke smørrebrød koster 85 kr., mens to stykker koster 160 kr. Vælg ud fra, hvor meget du ønsker at bestille, og brug priserne til at danne dig et klart overblik inden måltidet. Begge muligheder hører til frokostkortets smørrebrød.
+Et stykke smørrebrød koster 95 kr., mens to stykker koster 180 kr. Vælg ud fra, hvor meget du ønsker at bestille, og brug priserne til at danne dig et klart overblik inden måltidet. Begge muligheder hører til frokostkortets smørrebrød.
 
 ### 3. Se på resten af frokostkortet
 
-Frokostkortet rummer også klassikerne Ribeye, Ravioli, Club Sandwich, Pasta Trøffel og Snack Nachos. Du finder desuden salaterne Chèvre Chaud og Cæsar, burgere som Puls Burger og Veggie Burger samt retter fra havet. Hvis smørrebrød ikke passer til dagens appetit, kan du derfor vælge en anden ret fra kortet.
+Frokostkortet rummer også klassikerne Ribeye, Pasta Trøffel, Pasta Burrata, Club Sandwich og Snack Nachos. Du finder desuden salaterne Chèvre Chaud og Cæsar, burgere som Puls Burger og Veggie Burger samt retter fra havet. Hvis smørrebrød ikke passer til dagens appetit, kan du derfor vælge en anden ret fra kortet.
 
 ## Hvilke klassikere står på frokostkortet?
 
-Frokostkortets klassikere omfatter Ribeye (275 kr.), Ravioli (155 kr.), Club Sandwich (145 kr.), Pasta Trøffel (135 kr.) og Snack Nachos (95 kr.). Det giver flere forskellige retter at vælge imellem, når frokosten ikke skal være smørrebrød. Til Pasta Trøffel og Snack Nachos kan du tilvælge grillet kyllingebryst for 30 kr.
+Frokostkortets klassikere omfatter Ribeye (325 kr.), Pasta Trøffel (185 kr.), Pasta Burrata (155 kr.), Club Sandwich (155 kr.) og Snack Nachos (135 kr.). Det giver flere forskellige retter at vælge imellem, når frokosten ikke skal være smørrebrød. Pasta Trøffel serveres med grillet kyllingebryst, og til Snack Nachos kan du tilvælge crispy kylling for 30 kr.
 
 ### 1. Vælg mellem kød og pasta
 
-Vil du have Ribeye, finder du den blandt frokostkortets klassikere. Ravioli og Pasta Trøffel er også på kortet, hvis du hellere vil vælge en pastaret. Retterne giver dig forskellige muligheder uden at forlade frokostmenuen.
+Vil du have Ribeye, finder du den blandt frokostkortets klassikere. Pasta Burrata og Pasta Trøffel er også på kortet, hvis du hellere vil vælge en pastaret. Retterne giver dig forskellige muligheder uden at forlade frokostmenuen.
 
 ### 2. Gå efter en sandwich eller noget at dele
 
@@ -1029,11 +1029,11 @@ Ud over klassikerne har frokostkortet salater, burgere og retter fra havet. Her 
 
 ### 1. Vælg salat eller burger
 
-Salaterne er Chèvre Chaud og Cæsar, begge til 145 kr. Burgerne er Puls Burger, Spicy Burger, Kylling Burger og Veggie Burger, alle til 145 kr. og serveret med ovnbagte timiankartofler; grove fritter koster 10 kr. ekstra. Find den kategori, der passer til din frokostlyst, og vælg derefter blandt retterne på kortet.
+Salaterne er Chèvre Chaud og Cæsar, begge til 165 kr. Burgerne er Puls Burger, Spicy Burger og Crispy Chicken til 175 kr. og Veggie Burger til 165 kr., alle serveret med fritter. Find den kategori, der passer til din frokostlyst, og vælg derefter blandt retterne på kortet.
 
 ### 2. Se på retterne fra havet
 
-Frokostkortets udvalg fra havet består af Moules Frites (155 kr.), Fish N' Chips (155 kr.) og Calamari Fritti (105 kr.). Sammen med salaterne, burgerne og klassikerne giver det et bredt frokostkort at vælge fra, også hvis I ikke alle vil have det samme.
+Frokostkortets udvalg fra havet består af Moules Frites (165 kr.) og Fish N' Chips (165 kr.). Sammen med salaterne, burgerne og klassikerne giver det et bredt frokostkort at vælge fra, også hvis I ikke alle vil have det samme.
 
 ## Hvor ligger PULS i forhold til Royal Arena, Bella Centret og Fields?
 
@@ -1097,11 +1097,11 @@ PULS serverer frokost mandag-fredag kl. 11-16 og lørdag-søndag kl. 10-16. Smø
 
 ### Hvad koster smørrebrød på PULS?
 
-Ét stykke smørrebrød koster 85 kr., og to stykker koster 160 kr. Smørrebrød serveres til kl. 15.
+Ét stykke smørrebrød koster 95 kr., og to stykker koster 180 kr. Smørrebrød serveres til kl. 15.
 
 ### Hvilke muligheder er der på frokostkortet ud over smørrebrød?
 
-Frokostkortet har klassikere som Ribeye, Ravioli, Club Sandwich, Pasta Trøffel og Snack Nachos. Der er også salater, burgere og retter fra havet.
+Frokostkortet har klassikere som Ribeye, Pasta Trøffel, Pasta Burrata, Club Sandwich og Snack Nachos. Der er også salater, burgere og retter fra havet.
 
 ### Hvor langt er der fra PULS til Royal Arena og Bella Centret?
 
@@ -1315,10 +1315,10 @@ Aftenkortet har syv pizzaer, to pastaretter og flere småretter med italienske n
 
 ### Hvilke pizzaer står på aftenkortet?
 
-- Prosciutto, 145 kr.: tomat, frisk mozzarella, lufttørret skinke, rucola, pesto.
-- Piccante, 135 kr.: tomat, frisk mozzarella, ventricina (stærk krydret pølse).
-- Vitello, 135 kr.: tomat, frisk mozzarella, kalvekød, blue cheese, tuncreme, kapers.
-- Pepperoni, 135 kr.: tomat, frisk mozzarella, pepperoni.
+- Prosciutto, 155 kr.: tomat, frisk mozzarella, lufttørret skinke, rucola, pesto.
+- Piccante, 155 kr.: tomat, frisk mozzarella, ventricina (stærk krydret pølse).
+- Vitello, 155 kr.: tomat, frisk mozzarella, kalvekød, blue cheese, tuncreme, kapers.
+- Pepperoni, 145 kr.: tomat, frisk mozzarella, pepperoni.
 - Bianca, 135 kr.: frisk mozzarella, kartoffel, rosmarin, hvidløg, trøffelolie.
 - Rucola, 135 kr.: tomat, frisk mozzarella, rucola, cherrytomat, parmesan.
 - Margherita, 125 kr.: tomat, frisk mozzarella, basilikum.
@@ -1327,16 +1327,16 @@ Alle syv pizzaer har frisk mozzarella. Margherita er den enkleste med tomat, moz
 
 ### Hvilke pastaretter står på aftenkortet?
 
-- Pasta Trøffel, 165 kr.: linguine, svampe, cremet sauce med trøffel. Med grillet kyllingebryst koster det 30 kr. ekstra.
-- Ravioli, 165 kr.: ravioli, ricotta, spinat, salvie, frisk parmesan.
+- Pasta Trøffel, 195 kr.: rigatoni, svampe, cremet sauce med trøffel, grillet kyllingebryst.
+- Pasta Burrata, 165 kr.: rigatoni, tomatsauce, hvidløg, mild chili, burrata, frisk basilikum.
 
 ### Hvilke småretter har aftenkortet?
 
 - Carpaccio, 135 kr.: tyndskåret kalveinderlår, olivenolie, rucola, pinjekerner, parmesan.
-- Charcuterie, 125 kr.: lufttørret skinke, chorizo, ost, kompot, brød.
+- Charcuterie, 135 kr.: lufttørret skinke, chorizo, ost, kompot, brød.
 - Burrata, 125 kr.: cherrytomater, rucola, pesto, balsamico, basilikum.
 - Rejecocktail, 125 kr.: spæd salat, håndpillede rejer, avocado, caviart, thousand island dressing, citron, dild.
-- Snack Nachos, 95 kr.: cheddarost, jalapeños, chimichurri, guacamole, creme fraiche. Med grillet kyllingebryst koster det 30 kr. ekstra.
+- Snack Nachos, 135 kr.: cheddarost, jalapeños, chimichurri, guacamole, creme fraiche. Med crispy kylling koster det 30 kr. ekstra.
 - Bruschetta Al Pomodoro, 85 kr.: rustikt brød, tomat, hvidløg, basilikum, olivenolie. Med håndpillede rejer koster det 25 kr. ekstra.
 - Gratineret Gedeost, 75 kr.: valnød, honning, ristet brød chips.
 
@@ -1348,24 +1348,24 @@ Aftenkortet har også kød og fisk, salater, burgere og desserter. Priserne nede
 
 ### Hvad står der under Kød & Fisk og Salater?
 
-- Ribeye, 325 kr.: kornfodret kødkvæg fra Uruguay, sprøde fritter, bearnaise sauce.
-- Braiseret Okse, 235 kr.: langtidsbraiseret oksetykkam, knuste kartofler med trøffel, sauterede svampe, perleløg, demi glace, hakkede mandler.
+- Ribeye, 345 kr.: kornfodret kødkvæg fra Uruguay, sprøde fritter, bearnaise sauce.
+- Braiseret Okse, 245 kr.: langtidsbraiseret oksetykkam, knuste kartofler med trøffel, sauterede svampe, perleløg, demi glace, hakkede mandler.
 - Fish N' Chips, 175 kr.: torsk, grove fritter, sauce tartar.
 - Moules Frites, 175 kr.: hvidvinsdampende blåmuslinger, cremet sauce, grove fritter, aioli.
-- Chèvre Chaud, 155 kr.: gedeost, grillet brød, syltede græskar, salat, balsamico glace, honning ristede valnødder, blåbær.
-- Cæsar, 155 kr.: klassisk cæsar, grillet kyllingebryst, papadums.
+- Chèvre Chaud, 175 kr.: gedeost, grillet brød, syltede græskar, salat, balsamico glace, honning ristede valnødder, blåbær.
+- Cæsar, 175 kr.: klassisk cæsar, crispy kylling, papadums.
 
 ### Hvilke burgere og desserter står på aftenkortet?
 
-- Puls Burger, 155 kr.: flammegrillet oksekød, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, dijonnaise.
-- Spicy Burger, 155 kr.: flammegrillet oksekød, brioche bolle, spæd salat, cheddar, syltede jalapeños, spicy salsa, chilimayo.
-- Kylling Burger, 155 kr.: grillet kyllingebryst, brioche bolle, spæd salat, cheddar, løg, agurk, dijonnaise.
-- Veggie Burger, 155 kr.: kikærtebøf, brioche bolle, spæd salat, tomat, agurk, dijonnaise.
+- Puls Burger, 180 kr.: flammegrillet oksekød, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, dijonnaise, bacon, fritter.
+- Spicy Burger, 180 kr.: flammegrillet oksekød, brioche bolle, spæd salat, cheddar, syltede jalapeños, spicy salsa, chilimayo, bacon, fritter.
+- Crispy Chicken, 180 kr.: crispy kylling, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, dijonnaise, bacon, fritter.
+- Veggie Burger, 165 kr.: kikærtebøf, brioche bolle, spæd salat, tomat, agurk, dijonnaise, fritter.
 - Crème Brûlée, 85 kr.: fløjlsblød vaniljecreme, sprød sukkerskorpe, friske bær.
 - Vanilje Panna Cotta, 85 kr.: silkeblød panna cotta, karamelliseret pære, syltede bær.
 - Chokolade Fondant, 95 kr.: lun chokoladefondant med blød chokoladekerne, vaniljeis, syltede bær, crumble.
 
-Burgerne serveres med ovnbagte timiankartofler. Vil du hellere have grove fritter, koster det 10 kr. ekstra, og bacon koster 15 kr. ekstra. Til dem, der ønsker noget uden kød, har kortet Veggie Burger med kikærtebøf, og restauranten tilbyder altid vegetariske alternativer. Spørgsmål om allergener kan du rette til personalet.
+Alle burgerne serveres med fritter, og i tre af dem er bacon med i prisen. Til dem, der ønsker noget uden kød, har kortet Veggie Burger med kikærtebøf, og restauranten tilbyder altid vegetariske alternativer. Spørgsmål om allergener kan du rette til personalet.
 
 ## Hvad kan jeg drikke til middagen hos PULS Kitchen & Bar?
 
@@ -1378,7 +1378,7 @@ Aftenkortet har en liste, der hedder Start Aftenen med et Glas, og drikkekortet 
 - Gin & Tonic, 115 kr.
 - Limoncello, 95 kr.
 - Dark N' Stormy, 115 kr.
-- Doriac Rosé, 95 kr.
+- Sydfransk Rosé, 95 kr.
 - French 75, 115 kr.
 - Prosecco, 75 kr.
 
@@ -1386,11 +1386,11 @@ På drikkekortet er Aperol Spritz sammensat af Aperol, prosecco, danskvand og ap
 
 ### Hvilke italienske vine står på drikkekortet?
 
-- Pinot Grigio, Bertoldi, Garda, Italien: 85 kr. pr. glas eller 295 kr. pr. flaske.
-- Rosso Rossetti, Toscana, Italien: 85 kr. pr. glas eller 295 kr. pr. flaske.
-- Ripasso Superiore Semprebon, Valpolicella Classico, Italien: 100 kr. pr. glas eller 395 kr. pr. flaske.
+- Pinot Grigio, Kellerei Bozen, Südtirol: 100 kr. pr. glas eller 475 kr. pr. flaske.
+- Primitivo, Luccarelli, Puglia: 85 kr. pr. glas eller 325 kr. pr. flaske.
+- Ripasso Superiore Semprebon, Valpolicella Classico: 100 kr. pr. glas eller 475 kr. pr. flaske.
 
-Drikkekortet beskriver Pinot Grigio som en frisk halvtør italiensk klassiker og Rosso Rossetti som charmerende og saftig med friske frugtige toner. Ud over de italienske vine har kortet bobler, rosé, hvidvin, rødvin og dessertvin.
+Drikkekortet beskriver Pinot Grigio som en frisk, frugtig og charmerende italiensk klassiker og Primitivo som blød, frugtig og sødmefuld. Ud over de italienske vine har kortet bobler, rosé, hvidvin, rødvin og dessertvin.
 
 ## Hvilket tilbehør, hvilken kaffe og hvilke alkoholfri drikke findes på menuen?
 
@@ -1400,8 +1400,7 @@ Aftenkortet har en gruppe med tilbehør, og drikkekortet har øl, kaffe, sodavan
 
 - Sprøde Fritter, 55 kr., med dip.
 - Chicken Hotwings, 55 kr., med dip.
-- Ovnbagte Timiankartofler, 45 kr., med dip.
-- Sides & Snacks, 35 kr.: grøn salat, peber, saltede mandler, middelhavsolver.
+- Sides & Snacks, 35 kr.: grøn salat, peber, saltede mandler, middelhavsoliven.
 - Dip & Sauce, 10 kr.: ketchup, mayo, chili mayo, estragon mayo, aioli, trøffelmayo, bearnaise, svampesauce.
 
 ### Hvilke øl og alkoholfri drikke er der på drikkekortet?
@@ -1425,30 +1424,29 @@ Aftenkortet har en gruppe med tilbehør, og drikkekortet har øl, kaffe, sodavan
 
 ## Hvad koster pasta til frokost og til aften?
 
-Frokostkortet og aftenkortet har begge Pasta Trøffel og Ravioli, men priserne er forskellige. Frokostkortet serveres fra kl. 11.00 på hverdage og kl. 10.00 i weekenden, alle dage til kl. 16.00.
+Frokostkortet og aftenkortet har begge Pasta Trøffel og Pasta Burrata, men priserne er forskellige. Frokostkortet serveres fra kl. 11.00 på hverdage og kl. 10.00 i weekenden, alle dage til kl. 16.00.
 
 ### Hvad er forskellen i pris?
 
-- Pasta Trøffel: 135 kr. til frokost og 165 kr. om aftenen.
-- Ravioli: 155 kr. til frokost og 165 kr. om aftenen.
+- Pasta Trøffel: 185 kr. til frokost og 195 kr. om aftenen.
+- Pasta Burrata: 155 kr. til frokost og 165 kr. om aftenen.
 - Pizza serveres fra aftenkortet, som gælder fra kl. 16.00.
 
 ### Hvilke andre retter har forskellig pris til frokost og aften?
 
-- Ribeye: 275 kr. til frokost og 325 kr. om aftenen.
-- Fish N' Chips: 155 kr. til frokost og 175 kr. om aftenen.
-- Moules Frites: 155 kr. til frokost og 175 kr. om aftenen.
-- Puls Burger: 145 kr. til frokost og 155 kr. om aftenen.
+- Ribeye: 325 kr. til frokost og 345 kr. om aftenen.
+- Fish N' Chips: 165 kr. til frokost og 175 kr. om aftenen.
+- Moules Frites: 165 kr. til frokost og 175 kr. om aftenen.
+- Puls Burger: 175 kr. til frokost og 180 kr. om aftenen.
 
 Vil du bruge sammenligningen til at vælge tidspunkt, så husk, at restauranten tager forbehold for prisændringer.
 
 ### Hvad ellers står der på frokostkortet?
 
-- Smørrebrød, 1 stk. 85 kr. og 2 stk. 160 kr., frem til kl. 15.00: Rødspætte, Avocado, Lakse Rilette, Hønsesalat, Roast Beef, Kartoffelmad og Æg & Rejer.
-- Club Sandwich, 145 kr.: grillet kyllingebryst, spæd salat, tomat, rødløg, bacon, karry, ovnbagte timiankartofler, dijonnaise.
-- Chèvre Chaud og Cæsar, 145 kr. hver.
-- Calamari Fritti, 105 kr.: blæksprutteringe, grillet citron, urt, aioli, sauce tatar.
-- Snack Nachos, 95 kr.
+- Smørrebrød, 1 stk. 95 kr. og 2 stk. 180 kr., frem til kl. 15.00: Rødspætte, Avocado, Lakse Rilette, Hønsesalat, Roast Beef, Kartoffelmad og Æg & Rejer.
+- Club Sandwich, 155 kr.: grillet kyllingebryst, spæd salat, tomat, rødløg, bacon, karry, ovnbagte timiankartofler, dijonnaise.
+- Chèvre Chaud og Cæsar, 165 kr. hver.
+- Snack Nachos, 135 kr.
 
 Smørrebrødet hører til frokost, mens pizza og pasta har deres plads på aftenkortet, så hvad du vil have, afgør også, hvornår du booker.
 
@@ -1525,12 +1523,12 @@ Ja. Restauranten har en koncert- og konferencemenu, som kun serveres på udvalgt
 
 ### Hvad står på koncert- og konferencemenuen?
 
-- Ribeye Steak, 325 kr.: Ribeye 300g, sprøde fritter, bearnaise.
-- Pasta Trøffel, 195 kr.: linguine, grillet kylling, svampe, trøffel, cremet sauce.
+- Ribeye Steak, 345 kr.: kornfodret kødkvæg fra Uruguay, sprøde fritter, bearnaise.
+- Pasta Trøffel, 195 kr.: rigatoni, svampe, cremet sauce med trøffel, grillet kyllingebryst.
 - Puls Burger, 180 kr.: flammegrillet oksekød, bacon, brioche bolle, spæd salat, cheddar, løg, tomat, agurk, fritter, dijonnaise.
 - Fish N' Chips, 175 kr.: torsk, grove fritter, sauce tartar.
-- Chèvre Chaud Salat, 155 kr.: gedeost, grillet brød, syltede græskar, spæd salat, balsamico glace, honning ristede valnødder, friske bær.
-- Kokken Anbefaler: Ribeye Steak med sprøde fritter og bearnaise plus Vanilje Panna Cotta, samlet pris 375 kr.
+- Chèvre Chaud Salat, 175 kr.: gedeost, grillet brød, syltede græskar, spæd salat, balsamico glace, honning ristede valnødder, friske bær.
+- Kokken Anbefaler: Ribeye Steak med sprøde fritter og bearnaise plus Vanilje Panna Cotta, samlet pris 395 kr.
 - Vanilje Panna Cotta, 85 kr.
 
 Restauranten skriver, at den altid har plads på koncertaftener, og anbefaler at booke på forhånd. Bookingsiden har en særskilt type, Koncert - Royal Arena. Grupper kan skrive til info@pulskitchen.dk. Det fulde bar- og vinkort er tilgængeligt hele aftenen.
@@ -1565,7 +1563,7 @@ Restauranten er Ørestads moderne bistro med sloganet "New Yorker Rawness with P
 
 ### Hvad koster en pizza på aftenkortet?
 
-Pizzaerne koster mellem 125 kr. og 145 kr. Margherita koster 125 kr., og Prosciutto koster 145 kr.
+Pizzaerne koster mellem 125 kr. og 155 kr. Margherita koster 125 kr., og Prosciutto koster 155 kr.
 
 ### Er der vegetariske retter?
 
@@ -1861,7 +1859,7 @@ Læs også: [Komponér din egenbrunch.](https://www.pulskitchen.dk/brunch)`
 
 - Afstand: 500 m til Royal Arena (5-7 minutters gang) og 600 m til Bella Centret.
 - Tider: mandag-fredag kl. 11-16 og lørdag-søndag kl. 10-16.
-- Smørrebrød serveres frem til kl. 15: 85 kr. for ét stykke og 160 kr. for to.
+- Smørrebrød serveres frem til kl. 15: 95 kr. for ét stykke og 180 kr. for to.
 - Pladser: 140 indendørs og 150 på den store træterrasse ved vandet.
 
 ## Hvor ligger PULS Kitchen i forhold til Royal Arena?
@@ -1906,23 +1904,23 @@ Er I flere ved bordet, kan I vælge hver jeres smørrebrød.
 
 ## Hvad koster smørrebrød hos PULS Kitchen?
 
-Ét stykke smørrebrød koster 85 kr., og to stykker koster 160 kr. Til Rødspætte og Avocado kan du tilvælge håndpillede fjordrejer for 25 kr.
+Ét stykke smørrebrød koster 95 kr., og to stykker koster 180 kr. Til Rødspætte og Avocado kan du tilvælge håndpillede fjordrejer for 25 kr.
 
 ## Hvilke burgere og klassikere finder du på frokostkortet?
 
-Du kan vælge mellem fire burgere: Puls Burger, Spicy Burger, Veggie Burger og en burger med crispy kylling. Blandt klassikerne er der Ribeye, Ravioli, Club Sandwich, Pasta Trøffel og Snack Nachos.
+Du kan vælge mellem fire burgere: Puls Burger, Spicy Burger, Veggie Burger og en burger med crispy kylling. Blandt klassikerne er der Ribeye, Pasta Trøffel, Pasta Burrata, Club Sandwich og Snack Nachos.
 
 ### 1. Vælg en burger
 
-Puls Burger og Spicy Burger er lavet på flammegrillet oksekød i brioche bolle, og Veggie Burger er lavet på kikærtebøf. Burgerne koster 155 kr. og serveres med ovnbagte timiankartofler. Vil du hellere have grove fritter, koster det 10 kr. ekstra.
+Puls Burger og Spicy Burger er lavet på flammegrillet oksekød i brioche bolle, og Veggie Burger er lavet på kikærtebøf. Puls Burger, Spicy Burger og burgeren med crispy kylling koster 175 kr., og Veggie Burger koster 165 kr. Alle serveres med fritter.
 
 ### 2. Vælg en klassiker
 
-Ribeye er kornfodret kødkvæg fra Uruguay med sprøde fritter og bearnaise og koster 325 kr. Ravioli med ricotta, spinat, salvie og frisk parmesan koster 155 kr., og det samme gør Club Sandwich og Pasta Trøffel. Snack Nachos koster 115 kr.
+Ribeye er kornfodret kødkvæg fra Uruguay med sprøde fritter og bearnaise og koster 325 kr. Pasta Burrata med tomatsauce, mild chili og burrata koster 155 kr., og det samme gør Club Sandwich. Pasta Trøffel med grillet kyllingebryst koster 185 kr., og Snack Nachos koster 135 kr.
 
 ## Hvilke salater og retter fra havet kan du vælge?
 
-Frokostkortet har to salater, Chèvre Chaud og Cæsar, begge til 155 kr. Fra havet kan du få Moules Frites med hvidvinsdampede blåmuslinger og Fish N' Chips med torsk, begge til 165 kr.
+Frokostkortet har to salater, Chèvre Chaud og Cæsar, begge til 165 kr. Fra havet kan du få Moules Frites med hvidvinsdampede blåmuslinger og Fish N' Chips med torsk, begge til 165 kr.
 
 ## Kan du få en drink sammen med frokosten?
 
@@ -1946,11 +1944,11 @@ Frokost serveres mandag-fredag kl. 11-16 og lørdag-søndag kl. 10-16. Smørrebr
 
 ### Hvad koster smørrebrød?
 
-Ét stykke smørrebrød koster 85 kr., og to stykker koster 160 kr.
+Ét stykke smørrebrød koster 95 kr., og to stykker koster 180 kr.
 
 ### Hvilke burgere kan jeg bestille til frokost?
 
-Frokostkortet har Puls Burger, Spicy Burger, Veggie Burger og en burger med crispy kylling. Alle koster 155 kr.
+Frokostkortet har Puls Burger, Spicy Burger, Veggie Burger og en burger med crispy kylling. Veggie Burger koster 165 kr., de tre andre 175 kr., og alle serveres med fritter.
 
 ### Kan jeg bestille en drink til frokost?
 
